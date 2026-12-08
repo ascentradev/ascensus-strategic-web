@@ -11,12 +11,74 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0A0A0A; --bg-elev: #111318;
-      --gold: #C6AA4C; --line: rgba(198,170,76,.15);
-      --text: #F5F3EF; --text-dim: #A8A090; --text-mute: #5E5A52;
+      --bg: #0A0A0A;
+      --bg-soft: #121212;
+      --bg-elev: #181C24;
+      --line: rgba(198,170,76,.18);
+      --line-soft: rgba(255,255,255,.06);
+      --gold: #C6AA4C;
+      --gold-soft: #B09840;
+      --gold-dim: rgba(198,170,76,.55);
+      --gold-glow: rgba(198,170,76,.12);
+      --text: #F5F3EF;
+      --text-dim: #A8A090;
+      --text-mute: #6E6960;
+      --text-ui: #f0f0f0;
+      --text-support: #a1a4a5;
+      --error: #e07070;
+      --fs-caption: 12px;
+      --fs-body-sm: 14px;
+      --fs-body: 16px;
+      --fs-lead: 18px;
+      --fs-subheading-sm: 20px;
+      --fs-subheading: 22px;
+      --fs-heading-sm: 28px;
+      --fs-heading: clamp(28px,3.5vw,44px);
+      --fs-heading-lg: clamp(32px,4vw,54px);
+      --fs-display: clamp(40px,5.5vw,70px);
+      --fs-metric: clamp(40px,4.5vw,60px);
+      --fs-feature: 32px;
+      --fs-brand: 26px;
+      --fs-quote: clamp(19px,2.2vw,27px);
+      --fs-metric-sm: clamp(36px,4vw,52px);
+      --space-2: 2px;
+      --space-4: 4px;
+      --space-8: 8px;
+      --space-12: 12px;
+      --space-16: 16px;
+      --space-20: 20px;
+      --space-24: 24px;
+      --space-28: 28px;
+      --space-32: 32px;
+      --space-36: 36px;
+      --space-40: 40px;
+      --space-44: 44px;
+      --space-48: 48px;
+      --space-52: 52px;
+      --space-56: 56px;
+      --space-64: 64px;
+      --space-72: 72px;
+      --space-80: 80px;
+      --space-88: 88px;
+      --space-100: 100px;
+      --space-120: 120px;
+      --space-140: 140px;
+      --space-180: 180px;
+      --radius-pill: 999px;
+      --radius-md: 4px;
+      --radius-sm: 2px;
+      --radius-full: 50%;
+      --shadow-progress: 0 0 10px var(--gold-dim);
+      --shadow-scroll-dot: 0 0 12px var(--gold-dim),0 0 24px rgba(198,170,76,.2);
+      --shadow-timeline: 0 0 16px var(--gold-glow);
+      --shadow-step: 0 0 22px var(--gold-glow);
+      --shadow-nav: 0 0 24px var(--gold-glow);
       --serif: "Playfair Display","Times New Roman",serif;
       --accent: "Cormorant Garamond","Times New Roman",serif;
-      --sans: "Inter",system-ui,sans-serif;
+      --sans: "Inter",system-ui,-apple-system,sans-serif;
+      --maxw: 1240px;
+      --ease: cubic-bezier(.25,.1,.25,1);
+      --ease-out: cubic-bezier(0,0,.2,1);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -34,39 +96,39 @@
 
     .top-bar {
       border-bottom: 1px solid var(--line);
-      padding: 24px 40px;
+      padding: var(--space-24) var(--space-40);
       display: flex; align-items: center; justify-content: space-between;
       position: sticky; top: 0; background: rgba(10,10,10,.92);
       backdrop-filter: blur(20px); z-index: 10;
     }
-    .brand { font-family: var(--serif); font-size: 18px; font-weight: 500; letter-spacing: .02em; }
+    .brand { font-family: var(--serif); font-size: var(--fs-lead); font-weight: 500; letter-spacing: .02em; }
     .brand span { color: var(--gold); font-family: var(--accent); font-style: italic; font-size: 1.18em; }
     .back-link {
-      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 400; letter-spacing: 0;
-      text-transform: none; color: #f0f0f0; transition: color .2s;
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: var(--fs-body-sm); font-weight: 400; letter-spacing: 0;
+      text-transform: none; color: var(--text-ui); transition: color .2s;
     }
     .back-link:hover { color: var(--gold); }
 
-    .page { max-width: 760px; margin: 0 auto; padding: 80px 40px 120px; }
-    .eyebrow { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: 14px; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
-    .page-title { font-family: var(--serif); font-size: clamp(28px, 5vw, 42px); font-weight: 400; line-height: 1.15; margin-bottom: 12px; }
+    .page { max-width: 760px; margin: 0 auto; padding: var(--space-80) var(--space-40) var(--space-120); }
+    .eyebrow { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: var(--fs-body-sm); letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin-bottom: var(--space-20); }
+    .page-title { font-family: var(--serif); font-size: clamp(28px, 5vw, 42px); font-weight: 400; line-height: 1.15; margin-bottom: var(--space-12); }
     .page-title em { font-family: var(--accent); font-style: italic; color: var(--gold); font-size: 1.1em; }
-    .updated { font-size: 12px; color: var(--text-mute); margin-bottom: 64px; padding-bottom: 40px; border-bottom: 1px solid var(--line); }
+    .updated { font-size: var(--fs-caption); color: var(--text-mute); margin-bottom: var(--space-64); padding-bottom: var(--space-40); border-bottom: 1px solid var(--line); }
 
-    section { margin-bottom: 52px; }
+    section { margin-bottom: var(--space-52); }
     h2 {
-      font-size: 10px; font-weight: 500; letter-spacing: .22em;
+      font-size: var(--fs-caption); font-weight: 500; letter-spacing: .22em;
       text-transform: uppercase; color: var(--gold);
-      margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+      margin-bottom: var(--space-20); padding-bottom: var(--space-12); border-bottom: 1px solid var(--line);
     }
-    p { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; color: #a1a4a5; font-size: 16px; line-height: 1.6; margin-bottom: 16px; }
+    p { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; color: var(--text-support); font-size: var(--fs-body); line-height: 1.6; margin-bottom: var(--space-16); }
     p:last-child { margin-bottom: 0; }
     strong { color: var(--text); font-weight: 500; }
 
     ul { list-style: none; padding: 0; margin-bottom: 0; }
     ul li {
-      font-size: 14px; color: var(--text-dim);
-      padding: 10px 0 10px 20px; border-bottom: 1px solid rgba(198,170,76,.07);
+      font-size: var(--fs-body-sm); color: var(--text-dim);
+      padding: var(--space-12) 0 var(--space-12) var(--space-20); border-bottom: 1px solid rgba(198,170,76,.07);
       position: relative;
     }
     ul li:last-child { border-bottom: none; }
@@ -75,23 +137,23 @@
     .data-table { width: 100%; border-collapse: collapse; }
     .data-table tr { border-bottom: 1px solid var(--line); }
     .data-table tr:last-child { border-bottom: none; }
-    .data-table td { padding: 12px 0; font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: 14px; line-height: 1.6; color: #a1a4a5; vertical-align: top; }
-    .data-table td:first-child { width: 200px; color: var(--text); font-size: 14px; letter-spacing: 0; text-transform: none; padding-right: 24px; }
+    .data-table td { padding: var(--space-12) 0; font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: var(--fs-body-sm); line-height: 1.6; color: var(--text-support); vertical-align: top; }
+    .data-table td:first-child { width: 200px; color: var(--text); font-size: var(--fs-body-sm); letter-spacing: 0; text-transform: none; padding-right: var(--space-24); }
 
     .highlight {
-      border: 1px solid var(--line); border-radius: 2px;
-      padding: 20px 24px; margin-bottom: 16px;
+      border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: var(--space-20) var(--space-24); margin-bottom: var(--space-16);
     }
     .highlight p { margin-bottom: 0; }
 
     .footer-note {
-      margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--line);
-      font-size: 12px; color: var(--text-mute); text-align: center; line-height: 1.6;
+      margin-top: var(--space-80); padding-top: var(--space-32); border-top: 1px solid var(--line);
+      font-size: var(--fs-caption); color: var(--text-mute); text-align: center; line-height: 1.6;
     }
 
     @media (max-width: 600px) {
-      .top-bar { padding: 20px 24px; }
-      .page { padding: 48px 24px 80px; }
+      .top-bar { padding: var(--space-20) var(--space-24); }
+      .page { padding: var(--space-48) var(--space-24) var(--space-80); }
       .data-table td:first-child { width: 140px; }
     }
   </style>
@@ -128,7 +190,7 @@
       <li><strong>Servicio de interés</strong> — para orientar su consulta al área correspondiente</li>
       <li><strong>Mensaje</strong> — descripción libre de su consulta o requerimiento</li>
     </ul>
-    <p style="margin-top:16px;">No recopilamos datos de navegación, no utilizamos cookies de seguimiento ni herramientas de analítica de terceros.</p>
+    <p style="margin-top:var(--space-16);">No recopilamos datos de navegación, no utilizamos cookies de seguimiento ni herramientas de analítica de terceros.</p>
   </section>
 
   <section>
@@ -155,7 +217,7 @@
     <ul>
       <li><strong>Web3Forms</strong> (web3forms.com) — servicio de entrega de formularios web. Recibe temporalmente los datos del formulario para transmitirlos a nuestro correo corporativo. No almacena los datos de forma permanente ni los comparte con terceros.</li>
     </ul>
-    <p style="margin-top:16px;">No vendemos, cedemos ni compartimos sus datos personales con ninguna otra entidad.</p>
+    <p style="margin-top:var(--space-16);">No vendemos, cedemos ni compartimos sus datos personales con ninguna otra entidad.</p>
   </section>
 
   <section>
@@ -167,7 +229,7 @@
       <li><strong>Supresión</strong> — solicitar la eliminación de sus datos</li>
       <li><strong>Oposición</strong> — oponerse al tratamiento en determinadas circunstancias</li>
     </ul>
-    <p style="margin-top:16px;">Para ejercer cualquiera de estos derechos, escríbanos a <a href="mailto:info@ascentrategic.com" style="color:var(--gold)">info@ascentrategic.com</a> indicando su solicitud. Responderemos en un plazo máximo de <strong>5 días hábiles</strong>.</p>
+    <p style="margin-top:var(--space-16);">Para ejercer cualquiera de estos derechos, escríbanos a <a href="mailto:info@ascentrategic.com" style="color:var(--gold)">info@ascentrategic.com</a> indicando su solicitud. Responderemos en un plazo máximo de <strong>5 días hábiles</strong>.</p>
     <p>También puede acudir a la <strong>Agencia de Protección de Datos de los Habitantes (PRODHAB)</strong> si considera que sus derechos han sido vulnerados: <a href="https://www.prodhab.go.cr" target="_blank" rel="noopener" style="color:var(--gold)">www.prodhab.go.cr</a>.</p>
   </section>
 

@@ -20,7 +20,7 @@ export default function Servicios() {
       </div>
       <div className="container subhero-inner">
         <div className="eyebrow reveal">Soluciones patrimoniales</div>
-        <h1 id="servicios-title" className="section-title reveal delay-1" style={{fontSize: 'clamp(42px,5vw,68px)', marginBottom: '24px'}}>Servicios diseñados para su <em>patrimonio</em></h1>
+        <h1 id="servicios-title" className="section-title reveal delay-1" style={{fontSize: 'var(--fs-display)', lineHeight: 1, marginBottom: 'var(--space-24)'}}>Servicios diseñados para su <em>patrimonio</em></h1>
         <p className="section-sub reveal delay-2" style={{maxWidth: '640px'}}>Cada estrategia se construye a la medida del perfil, los objetivos y el horizonte de cada cliente.</p>
       </div>
     </section>

@@ -51,7 +51,7 @@ export default function Nav() {
           <NavLink to="/" end onClick={() => setMobileOpen(false)}>Inicio</NavLink>
           <NavLink to="/servicios" onClick={() => setMobileOpen(false)}>Servicios</NavLink>
           <NavLink to="/quienes-somos" onClick={() => setMobileOpen(false)}>Quiénes Somos</NavLink>
-          <button onClick={openContactModal} className="btn btn-primary" style={{ marginTop: '20px', alignSelf: 'flex-start', border: 'none' }}>Conversemos</button>
+          <button onClick={openContactModal} className="btn btn-primary" style={{ marginTop: 'var(--space-20)', alignSelf: 'flex-start', border: 'none' }}>Conversemos</button>
         </div>
       </div>
     </nav>

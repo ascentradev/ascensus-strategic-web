@@ -21,7 +21,7 @@ export default function QuienesSomos() {
       </div>
       <div className="container subhero-inner">
         <div className="eyebrow reveal">Nuestra historia</div>
-        <h1 id="quienes-title" className="section-title reveal delay-1" style={{fontSize: 'clamp(42px,5vw,68px)', marginBottom: '24px'}}>Dos décadas y media de <em>experiencia</em> a su servicio</h1>
+        <h1 id="quienes-title" className="section-title reveal delay-1" style={{fontSize: 'var(--fs-display)', lineHeight: 1, marginBottom: 'var(--space-24)'}}>Dos décadas y media de <em>experiencia</em> a su servicio</h1>
         <p className="section-sub reveal delay-2" style={{maxWidth: '640px'}}>Ascensus Strategic nace de 25 años de trayectoria en los mercados financieros de Costa Rica y la región.</p>
       </div>
     </section>
