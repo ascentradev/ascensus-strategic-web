@@ -53,27 +53,63 @@ export default function Inicio() {
       </div>
     </section>
 
-    <section className="block socio-section" id="equipo">
+    <section className="block socio-section" id="diferenciadores">
       <div className="container">
         <div className="section-head reveal">
           <div>
-            <div className="section-tag">Liderazgo</div>
+            <div className="section-tag">Nuestros diferenciadores</div>
             <h2 className="section-title">Experiencia y <em>confianza</em> al servicio de su patrimonio.</h2>
           </div>
-          <p className="section-sub">Una trayectoria construida entre banca, mercado de capitales y administración de inversiones para clientes privados, con foco en preservar y hacer crecer patrimonios complejos.</p>
+          <p className="section-sub">Un equipo multidisciplinario que combina mercado de capitales, protección patrimonial, diversificación de activos y tecnología, con un mismo propósito: preservar y hacer crecer patrimonios complejos.</p>
         </div>
-        <div className="socio-grid">
-          <div className="socio-photo">
-            <img src={`${BASE}erick-profile.webp`} alt="Eric Rojas Z." width="640" height="856" />
-          </div>
-          <div className="reveal delay-2">
-            <div className="socio-titulo">Socio Principal &amp; Director General</div>
-            <h3 className="socio-nombre">Eric Rojas Z.</h3>
-            <div className="socio-licencia">Corredor de Bolsa · Licencia N.° 495</div>
-            <p className="socio-bio">25 años de experiencia en el mercado financiero, con 10 años en banca y 15 años en administración de inversiones en Puesto de Bolsa regulado. Más de $150M bajo asesoría.</p>
-            <p className="socio-bio">Corredor de Bolsa acreditado en Costa Rica, licencia N.° 495. Estudios superiores en Finanzas y Economía con énfasis en Banca y Mercado de Capitales en el ITCR y la UCR. Cursos especializados en Mercados Internacionales y Administración Individual de Portafolios de Inversión en la Bolsa Nacional de Valores.</p>
-          </div>
+        <div className="services-grid">
+          <article className="service reveal">
+            <div className="num">01</div>
+            <h3>Corredores de bolsa acreditados</h3>
+            <p>Acreditados ante la Bolsa Nacional de Valores, con estudios superiores en finanzas y economía y más de 15 años de experiencia en el mercado de valores local e internacional.</p>
+          </article>
+          <article className="service reveal delay-1">
+            <div className="num">02</div>
+            <h3>Agentes de seguros acreditados (SUGESE)</h3>
+            <p>Protección patrimonial a través de seguros de vida con ahorro, seguros societarios y seguros para créditos hipotecarios.</p>
+          </article>
+          <article className="service reveal delay-2">
+            <div className="num">03</div>
+            <h3>Asesoría bursátil y optimización patrimonial</h3>
+            <p>Acceso a múltiples opciones de inversión del mercado local e internacional a través de corredores de bolsa acreditados, con experiencia asesorando a bancos locales e internacionales, personas físicas y jurídicas, empresas de la economía social, fideicomisos y fundaciones, entre otros.</p>
+          </article>
+          <article className="service reveal">
+            <div className="num">04</div>
+            <h3>Agentes de bienes raíces de primer nivel</h3>
+            <p>Diversificación de inversiones mediante activos inmobiliarios cuidadosamente seleccionados.</p>
+          </article>
+          <article className="service reveal delay-1">
+            <div className="num">05</div>
+            <h3>Asesoría legal con experiencia bursátil</h3>
+            <p>Abogados con experiencia en el mercado de valores para la protección legal de su patrimonio.</p>
+          </article>
+          <article className="service reveal delay-2">
+            <div className="num">06</div>
+            <h3>Descuento de facturas</h3>
+            <p>Liquidez para empresas y rendimientos atractivos a corto plazo, con un alto nivel de seguridad para inversionistas.</p>
+          </article>
+          <article className="service reveal">
+            <div className="num">07</div>
+            <h3>Ingeniería y tecnología</h3>
+            <p>Ingenieros electrónicos y en sistemas, con experiencia en empresas transnacionales de primer nivel, expertos en transformar datos en decisiones inteligentes, software a la medida y automatización con IA.</p>
+          </article>
+          <article className="service reveal delay-1">
+            <div className="num">08</div>
+            <h3>Asesoría empresarial y fiscal</h3>
+            <p>Planificación fiscal y defensa administrativa, estructura corporativa y asesoría financiera a socios y accionistas, con servicios de tercerización —administración de nómina y outsourcing de personal— y de recursos humanos: perfiles de puesto, auditorías de nómina y asesoría laboral.</p>
+          </article>
+          <article className="service reveal delay-2">
+            <div className="num">09</div>
+            <h3>Acceso a mercados financieros mundiales</h3>
+            <p>A partir de plataformas internacionales de primer nivel: más de 160 mercados, plataformas digitales en tiempo real y custodia en instituciones de primer nivel, para todo tipo de inversionista desde US$10.000.</p>
+          </article>
         </div>
+        <div className="section-tag reveal" style={{marginTop: 'var(--space-40)', marginBottom: 0}}>Aliados supervisados por SUGEVAL y SUGESE · Bolsa Nacional de Valores · Equipo multidisciplinario</div>
       </div>
     </section>
 

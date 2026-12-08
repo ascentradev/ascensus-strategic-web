@@ -206,6 +206,14 @@
       .tl-dot{left:-34px}
     }
   
+/* Tarjeta de equipo: reutiliza Alianzas, Paso de proceso y Sección de socio (ver DESIGN.md) */
+.team-grid{grid-template-columns:repeat(2,1fr)}
+.team-card .step-dot{margin:0 0 var(--space-8);border-color:var(--gold);color:var(--gold);background:var(--bg-elev);box-shadow:var(--shadow-step)}
+.team-card .socio-titulo,.team-card .socio-nombre,.team-card .socio-bio{margin-bottom:0}
+.team-tags{display:flex;flex-wrap:wrap;gap:var(--space-8)}
+.team-note{margin-top:var(--space-40);max-width:none}
+@media(max-width:768px){.team-grid{grid-template-columns:1fr}}
+
 /* Animated Squares canvas wrapper */
 .grid-canvas-wrap{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 @media(max-width:768px){.grid-canvas-wrap{opacity:0.35}}

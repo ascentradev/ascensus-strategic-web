@@ -70,6 +70,35 @@ export default function QuienesSomos() {
       </div>
     </section>
 
+    <section className="block" id="equipo">
+      <div className="container">
+        <div className="section-head reveal">
+          <div>
+            <div className="section-tag">Quiénes somos</div>
+            <h2 className="section-title">Un equipo detrás de cada <em>decisión</em> patrimonial.</h2>
+          </div>
+          <p className="section-sub">Ascensus Strategic reúne a profesionales acreditados en mercado de valores y seguros, con gestión comercial dedicada, trabajando de forma coordinada para que cada patrimonio reciba una asesoría integral, no la mirada de una sola persona.</p>
+        </div>
+        <div className="alianzas-grid team-grid">
+          <article className="alianza team-card reveal">
+            <div className="step-dot">ER</div>
+            <div className="socio-titulo">Director Ejecutivo</div>
+            <h3 className="socio-nombre">Erick Rojas Z.</h3>
+            <p className="socio-bio">Corredor de Bolsa acreditado ante la Bolsa Nacional de Valores, licencia N.º 495, y Asesor de Seguros acreditado ante SUGESE. 25 años de experiencia en banca y mercado de capitales. Estudios superiores en Finanzas (TEC) y en Economía con énfasis en Banca y Mercado de Capitales (UCR), y cursos especializados en Mercados Internacionales y Administración de Portafolios de Inversión en la Bolsa Nacional de Valores.</p>
+            <div className="team-tags"><span className="alianza-badge">Lic. N.º 495</span><span className="alianza-badge">SUGESE</span></div>
+          </article>
+          <article className="alianza team-card reveal delay-1">
+            <div className="step-dot">GG</div>
+            <div className="socio-titulo">Ejecutiva de Negocios</div>
+            <h3 className="socio-nombre">Gabriela González H.</h3>
+            <p className="socio-bio">A cargo del desarrollo comercial y de nuevas relaciones con clientes, acompañando el primer contacto y la definición de necesidades patrimoniales.</p>
+            <div className="team-tags"><span className="alianza-badge">Desarrollo comercial</span></div>
+          </article>
+        </div>
+        <p className="section-sub team-note reveal">Nuestros asesores están acreditados ante las entidades correspondientes —la Bolsa Nacional de Valores y SUGESE— y desarrollan cada gestión conforme a la normativa aplicable.</p>
+      </div>
+    </section>
+
     <section className="block philosophy" style={{background: '#121214'}}>
       <div className="container">
         <div className="section-head reveal">

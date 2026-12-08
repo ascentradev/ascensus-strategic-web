@@ -72,9 +72,27 @@ export default function Servicios() {
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
           <article className="service reveal">
-            <div className="num">07 / Tecnología</div>
+            <div className="num">07 / Empresas</div>
+            <h3>Alianza Masterzon</h3>
+            <p>Asesoría a inversionistas en descuento de facturas y contratos de café, y mejores costos de descuento para empresas — alianza con Masterzon.</p>
+            <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
+          </article>
+          <article className="service reveal delay-1">
+            <div className="num">08 / Tecnología</div>
             <h3>IA &amp; Análisis de Datos</h3>
             <p>Asesoría en IA aplicada, inteligencia patrimonial y análisis de datos para elevar la capacidad de decisión con modelado, automatización y lectura estratégica de información.</p>
+            <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
+          </article>
+          <article className="service reveal delay-2">
+            <div className="num">09 / Empresas</div>
+            <h3>Asesoría Empresarial y Fiscal</h3>
+            <p>Planificación fiscal y defensa administrativa, estructura corporativa, contratos y precios de transferencia, y asesoría financiera a socios y accionistas. Incluye servicios de tercerización (administración de nómina y outsourcing de personal) y de recursos humanos (perfiles de puesto, auditorías de nómina y asesoría laboral) — alianza con Excellence Consulting.</p>
+            <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
+          </article>
+          <article className="service reveal">
+            <div className="num">10 / Inversión internacional</div>
+            <h3>Creación de Patrimonio Internacional</h3>
+            <p>Planes de ahorro e inversión en plataformas internacionales para todo tipo de inversionista: desde US$10.000 de capital o aportes mensuales desde US$300. Acceso a más de 160 mercados —acciones, ETFs, bonos y fondos mutuos—, plataformas digitales en tiempo real, custodia en instituciones financieras de primer nivel y cuentas protegidas.</p>
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
         </div>
@@ -109,20 +127,32 @@ export default function Servicios() {
             <p>Seguros de vida universales e indexados.</p>
             <span className="alianza-badge">Supervisada por SUGESE · AM Best 'A'</span>
           </article>
+          <article className="alianza reveal delay-3">
+            <div className="alianza-logo"><img className="logo-solid" src="/logos/masterzon.png" alt="Masterzon" /></div>
+            <h4>Masterzon</h4>
+            <p>Factoring Empresarial.</p>
+            <span className="alianza-badge">Descuento de facturas · Desde 2016</span>
+          </article>
           <article className="alianza reveal">
-            <div className="alianza-logo"><img src="/logos/investors-trust.png" alt="Investors Trust" /></div>
-            <h4>Investors Trust</h4>
-            <p>Líder global en productos unit-linked.</p>
-            <span className="alianza-badge">AM Best 'A-' · desde $10,000</span>
+            <div className="alianza-logo"><img src="/logos/excellence.png" alt="Excellence Consulting" /></div>
+            <h4>Excellence Consulting</h4>
+            <p>Asesoría empresarial y fiscal, tercerización y recursos humanos.</p>
+            <span className="alianza-badge">Presencia en Latinoamérica</span>
           </article>
           <article className="alianza reveal delay-1">
-            <div className="alianza-logo"><img src="/logos/real-estate.svg" alt="Red de Real Estate" /></div>
+            <div className="alianza-logo"><svg className="alianza-icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+            <h4>Plataformas Internacionales</h4>
+            <p>Ahorro e inversión internacional con custodia en instituciones de primer nivel.</p>
+            <span className="alianza-badge">Desde US$10,000 · +160 mercados</span>
+          </article>
+          <article className="alianza reveal delay-2">
+            <div className="alianza-logo"><svg className="alianza-icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
             <h4>Red de Real Estate</h4>
             <p>Agentes certificados para inversión residencial y comercial.</p>
             <span className="alianza-badge">Nacional e internacional</span>
           </article>
-          <article className="alianza reveal delay-2">
-            <div className="alianza-logo"><img src="/logos/abogados.svg" alt="Abogados Aliados" /></div>
+          <article className="alianza reveal delay-3">
+            <div className="alianza-logo"><svg className="alianza-icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
             <h4>Abogados Aliados</h4>
             <p>Estructuración de fideicomisos y planificación sucesoria.</p>
             <span className="alianza-badge">Blindaje patrimonial</span>

@@ -217,7 +217,12 @@ Todos los espacios son múltiplos de 4. Dos excepciones permitidas:
 ### Tarjeta de servicio
 **Rol:** Cada servicio del portafolio en la cuadrícula de Servicios.
 
-`.service`. Fondo `--bg`, relleno `--space-44` × `--space-36`. Número (`.num`) en Cormorant itálica dorada `--fs-subheading`; título (`h3`) en Playfair `--fs-subheading`; cuerpo en Inter `--fs-body`, color `--text-support`. En hover el fondo cambia a `--bg-soft` y aparece una línea dorada inferior. Las tarjetas se separan con 1px de `gap`, que dibuja la línea entre ellas. La tarjeta "Próximamente" lleva un badge en Inter `--fs-caption`, borde `--line`, esquinas `--radius-pill` y relleno `--space-2` × `--space-12`.
+`.service`. Fondo `--bg`, relleno `--space-44` × `--space-36`. Número (`.num`) en Cormorant itálica dorada `--fs-subheading`; título (`h3`) en Playfair `--fs-subheading`; cuerpo en Inter `--fs-body`, color `--text-support`. En hover el fondo cambia a `--bg-soft` y aparece una línea dorada inferior. Las tarjetas se separan con 1px de `gap`, que dibuja la línea entre ellas.
+
+### Tarjeta numerada
+**Rol:** Cada diferenciador de la firma en Inicio (9 tarjetas).
+
+No es un diseño nuevo: reutiliza la Tarjeta de servicio (`.services-grid` + `.service`). Fondo `--bg`, relleno `--space-44` × `--space-36`, líneas de 1px entre tarjetas y fondo `--bg-soft` en hover. El número va solo (01 a 09) en Cormorant itálica dorada `--fs-subheading`, sin categoría y sin flecha. Cuadrícula de 3 columnas (2 en tableta, 1 en celular). El encabezado es igual al de las demás secciones: section-tag, título a la izquierda y subtítulo a la derecha.
 
 ### Pilar
 **Rol:** Cada valor de la filosofía de la firma.
@@ -237,7 +242,11 @@ Todos los espacios son múltiplos de 4. Dos excepciones permitidas:
 ### Alianzas
 **Rol:** Instituciones aliadas en Servicios.
 
-`.alianza`. Logo, nombre en Playfair `--fs-subheading-sm` (`.alianza h4`) y descripción en Inter. Las cifras y datos van en badges (`.alianza-badge`) en Inter `--fs-caption`, dentro de una pastilla (`--radius-pill`) con borde `--line`.
+`.alianza`. Logo, nombre en Playfair `--fs-subheading-sm` (`.alianza h4`) y descripción en Inter. Las cifras y datos van en badges (`.alianza-badge`) en Inter `--fs-caption`, dentro de una pastilla (`--radius-pill`) con borde `--line`. Cuadrícula de 4 columnas en escritorio (8 tarjetas en 2 filas), 2 en tableta y 1 en celular. La pastilla se ajusta al largo del texto: las etiquetas largas pueden ocupar dos líneas.
+
+**Logos e íconos.** Aliado con marca: logo oficial (PNG o SVG con fondo transparente) guardado en `public/logos/`, en el espacio del logo (48px de alto; el logo mide máximo 40px de alto y 160px de ancho). Siempre en gris, y en blanco al pasar el mouse. Aliado sin marca propia (Plataformas Internacionales, Red de Real Estate, Abogados Aliados): ícono de línea de la librería Lucide, de 32px y trazo 1.5 (igual que las flechas del sitio), en `--text-dim` y `--text` en hover. Íconos: globo (`globe`), casa (`house`) y balanza (`scale`). No se dibujan íconos a mano.
+
+**Excepción permitida: Masterzon.** Su único logo oficial es un ícono relleno (cuadro con "Mz") y con el filtro gris se vuelve un bloque liso. Se muestra solo sin color (`grayscale`, clase `.logo-solid`), en gris oscuro y más claro en hover. Si Masterzon entrega una versión blanca o de líneas, se usa la regla general.
 
 ### Cifras
 **Rol:** Datos clave de la firma en Inicio ($150M+, 25 años…).
@@ -248,6 +257,11 @@ Todos los espacios son múltiplos de 4. Dos excepciones permitidas:
 **Rol:** Presentación del socio principal en Inicio.
 
 `.socio-section`. Nombre (`.socio-nombre`) en Playfair `--fs-feature`; cargo (`.socio-titulo`) en Inter `--fs-body-sm`, color `--text-support`, margen inferior `--space-8`; biografía en Inter `--fs-body`, color `--text-support`. Foto con esquinas `--radius-sm`.
+
+### Tarjeta de equipo
+**Rol:** Cada integrante del equipo en Quiénes Somos.
+
+No es un diseño nuevo: reutiliza la caja de Alianzas (2 columnas, líneas de 1px, relleno `--space-44` × `--space-36`), el círculo de Paso de proceso en su estado dorado para las iniciales, los textos de Sección de socio (cargo, nombre `--fs-feature`, biografía) y los badges de Alianzas para las etiquetas. Encabezado igual al de las demás secciones.
 
 ### Pie de página
 **Rol:** Datos de contacto y enlaces legales al final de cada página.
