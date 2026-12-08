@@ -13,7 +13,6 @@ export default function Footer() {
             <h5>Correo</h5>
             <ul>
               <li><span className="label">General</span><a href="mailto:info@ascentrategic.com">info@ascentrategic.com</a></li>
-              <li><span className="label">Director</span><a href="mailto:erojas@ascentrategic.com">erojas@ascentrategic.com</a></li>
             </ul>
           </div>
           <div className="footer-col">
@@ -26,7 +25,7 @@ export default function Footer() {
           <div className="footer-col">
             <h5>Oficina</h5>
             <ul>
-              <li>Escazú, Edificio Corporativo<br />Centro 27, 3er piso</li>
+              <li>Escazú, Edificio Corporativo<br />Centro 27</li>
               <li><span className="label">Horario</span>Lun–Vie 8:00 AM – 5:00 PM</li>
               <li>Solo con cita previa</li>
             </ul>

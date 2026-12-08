@@ -40,31 +40,31 @@ export default function QuienesSomos() {
             <div className="tl-dot"></div>
             <div className="tl-year">2001</div>
             <h3 className="tl-title">Inicio en Banca</h3>
-            <p className="tl-desc">El socio principal inicia su carrera en el sector bancario, acumulando una sólida formación en finanzas y mercados de capitales.</p>
+            <p className="tl-desc">La experiencia que da origen a Ascensus comienza en la banca costarricense, con formación sólida en finanzas y mercados de capitales.</p>
           </article>
           <article className="tl-item reveal delay-1">
             <div className="tl-dot"></div>
             <div className="tl-year">2011</div>
             <h3 className="tl-title">Gestión Privada</h3>
-            <p className="tl-desc">Transición hacia la administración de inversiones para clientes privados: personas físicas, jurídicas, bancos y empresas.</p>
+            <p className="tl-desc">Administración de inversiones en puesto de bolsa regulado para personas, empresas, asociaciones solidaristas, cooperativas e instituciones.</p>
           </article>
           <article className="tl-item reveal delay-2">
             <div className="tl-dot"></div>
             <div className="tl-year">2016</div>
             <h3 className="tl-title">Hito $100M</h3>
-            <p className="tl-desc">Superados los $100 millones en activos bajo gestión, consolidando la reputación como asesor de confianza.</p>
+            <p className="tl-desc">Más de US$100 millones bajo asesoría, con relaciones de confianza de largo plazo.</p>
           </article>
           <article className="tl-item reveal">
             <div className="tl-dot"></div>
             <div className="tl-year">2024</div>
             <h3 className="tl-title">$150M+ AUM</h3>
-            <p className="tl-desc">El portafolio bajo asesoría supera los $150 millones, con presencia en múltiples sectores e instrumentos.</p>
+            <p className="tl-desc">El portafolio asesorado supera los US$150 millones en múltiples sectores e instrumentos.</p>
           </article>
           <article className="tl-item reveal delay-1">
             <div className="tl-dot"></div>
             <div className="tl-year">2026</div>
             <h3 className="tl-title">Ascensus Strategic</h3>
-            <p className="tl-desc">Fundación formal de Ascensus Strategic el 1 de mayo de 2026, institucionalizando 25 años de experiencia al servicio de sus clientes.</p>
+            <p className="tl-desc">Fundación formal el 1 de mayo de 2026 y conformación de una red de aliados en inversiones, seguros, liquidez empresarial, asesoría fiscal y plataformas internacionales.</p>
           </article>
         </div>
       </div>
@@ -89,8 +89,8 @@ export default function QuienesSomos() {
             <article className="pillar">
               <div className="pillar-num">i</div>
               <div>
-                <h4>Independencia</h4>
-                <p>Sin compromisos con productos o instituciones financieras: nuestras recomendaciones responden únicamente al interés del cliente.</p>
+                <h4>Criterio propio</h4>
+                <p>Nuestras recomendaciones responden a sus objetivos y a su perfil. Trabajamos con una red abierta de aliados regulados para elegir, en cada caso, la mejor alternativa disponible.</p>
               </div>
             </article>
             <article className="pillar">
@@ -139,7 +139,7 @@ export default function QuienesSomos() {
           <div className="contact-inline">
             <span><a href="mailto:info@ascentrategic.com">info@ascentrategic.com</a></span>
             <span><a href="tel:+50688158332">(506) 8815-8332</a></span>
-            <span>Escazú, Centro 27, 3er piso</span>
+            <span>Escazú, Centro 27</span>
             <span>Lun–Vie 8–5 PM</span>
           </div>
         </div>

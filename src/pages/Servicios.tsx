@@ -71,9 +71,9 @@ export default function Servicios() {
             <p>Protección jurídica de propiedades, sociedades y estructuras patrimoniales mediante aliados expertos en planificación sucesoria, fideicomisos y blindaje legal.</p>
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
-          <article className="service service-coming reveal" style={{opacity: '.65'}}>
+          <article className="service reveal">
             <div className="num">07 / Tecnología</div>
-            <h3>IA &amp; Análisis de Datos <span className="badge-soon">Próximamente</span></h3>
+            <h3>IA &amp; Análisis de Datos</h3>
             <p>Asesoría en IA aplicada, inteligencia patrimonial y análisis de datos para elevar la capacidad de decisión con modelado, automatización y lectura estratégica de información.</p>
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
@@ -95,19 +95,19 @@ export default function Servicios() {
             <div className="alianza-logo"><img src="/logos/prival.webp" alt="Prival Securities" /></div>
             <h4>Prival Securities</h4>
             <p>Intermediación bursátil regulada por SUGEVAL.</p>
-            <span className="alianza-badge">Patrimonio mín. $300,000</span>
+            <span className="alianza-badge">Puesto de bolsa · SUGEVAL</span>
           </article>
           <article className="alianza reveal delay-1">
             <div className="alianza-logo"><img src="/logos/palig.png" alt="Pan-American Life Insurance Group" /></div>
             <h4>Pan-American Life (PALIG)</h4>
             <p>Seguros de vida patrimoniales.</p>
-            <span className="alianza-badge">AM Best 'A' · 49+ países</span>
+            <span className="alianza-badge">Supervisada por SUGESE · AM Best 'A' · 49+ países</span>
           </article>
           <article className="alianza reveal delay-2">
             <div className="alianza-logo"><img src="/logos/bmi.png" alt="BMI Financial Group" /></div>
             <h4>BMI Financial Group</h4>
             <p>Seguros de vida universales e indexados.</p>
-            <span className="alianza-badge">AM Best 'A'</span>
+            <span className="alianza-badge">Supervisada por SUGESE · AM Best 'A'</span>
           </article>
           <article className="alianza reveal">
             <div className="alianza-logo"><img src="/logos/investors-trust.png" alt="Investors Trust" /></div>

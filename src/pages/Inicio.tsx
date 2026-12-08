@@ -44,13 +44,9 @@ export default function Inicio() {
         </article>
         <article className="metric reveal delay-1">
           <div className="metric-value"><span className="count" data-target="25">0</span> años</div>
-          <div className="metric-label">De experiencia</div>
+          <div className="metric-label">De experiencia en banca y mercado de valores</div>
         </article>
         <article className="metric reveal delay-2">
-          <div className="metric-value"><span className="count" data-target="15">0</span> años</div>
-          <div className="metric-label">En inversiones privadas</div>
-        </article>
-        <article className="metric reveal delay-3">
           <div className="metric-value">2026</div>
           <div className="metric-label">Fundada en</div>
         </article>
@@ -136,7 +132,7 @@ export default function Inicio() {
           <div className="contact-inline" aria-label="Información de contacto">
             <span><a href="mailto:info@ascentrategic.com">info@ascentrategic.com</a></span>
             <span><a href="tel:+50688158332">(506) 8815-8332</a></span>
-            <span>Escazú, Centro 27, 3er piso</span>
+            <span>Escazú, Centro 27</span>
           </div>
         </div>
       </div>
