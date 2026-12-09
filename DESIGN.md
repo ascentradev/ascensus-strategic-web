@@ -5,7 +5,7 @@
 
 Esta guía describe el estado actual del sitio, extraído de `src/styles/*.css`, `src/pages/`, `src/components/` y las páginas legales en `public/`.
 
-Ascentrategic vive en un negro profundo y cálido (#0A0A0A), con una textura de ruido casi imperceptible y una retícula fina en el hero, como el papel de una carta privada vista de noche. El hero es editorial y sobrio: un titular en Playfair Display de hasta 70px, con una sola palabra en Cormorant Garamond itálica dorada, y en Inicio un toro dorado facetado como único elemento gráfico. El dorado (#C6AA4C) es el único color de acento: marca eyebrows, el botón primario, la página activa, numerales y años, y nunca se usa como fondo de sección. Los títulos van en blanco cálido (#F5F3EF) y el texto de apoyo en gris (#a1a4a5), lo que da una lectura tranquila y discreta, propia de banca privada. Los botones y badges son pastillas, los modales tienen esquinas de 4px, y las capas se separan con bordes finos en vez de sombras; los únicos brillos son dorados y suaves: el botón de navegación, la barra de progreso, la línea del proceso y los puntos activos. El movimiento es contenido: el contenido aparece con un fundido y un desplazamiento corto al hacer scroll (0.7s), los pasos del proceso se encienden en secuencia y los hovers duran entre 0.25s y 0.4s.
+Ascentrategic vive en un negro profundo y cálido (#0A0A0A), con una textura de ruido casi imperceptible y una retícula fina en el hero, como el papel de una carta privada vista de noche. El hero es editorial y sobrio: un titular en Playfair Display de hasta 70px, todo en el mismo color, y en Inicio un toro dorado facetado como único elemento gráfico. El dorado (#C6AA4C) es el único color de acento: marca eyebrows, el botón primario, la página activa, numerales y años, y nunca se usa como fondo de sección. Los títulos van en blanco cálido (#F5F3EF) y el texto de apoyo en gris (#a1a4a5), lo que da una lectura tranquila y discreta, propia de banca privada. Los botones y badges son pastillas, los modales tienen esquinas de 4px, y las capas se separan con bordes finos en vez de sombras; los únicos brillos son dorados y suaves: el botón de navegación, la barra de progreso, la línea del proceso y los puntos activos. El movimiento es contenido: el contenido aparece con un fundido y un desplazamiento corto al hacer scroll (0.7s), los pasos del proceso se encienden en secuencia y los hovers duran entre 0.25s y 0.4s.
 
 ## Tokens — Colores
 | Nombre | Valor | Token | Rol |
@@ -36,12 +36,12 @@ Ascentrategic vive en un negro profundo y cálido (#0A0A0A), con una textura de 
 - **Tracking:** -0.01em (-0.02em en cifras)
 - **Rol:** Títulos de hero, secciones, cierre, tarjetas, pasos, pilares, cifras y nombre del socio.
 
-### Cormorant Garamond — Énfasis en itálica · `--accent`
+### Cormorant Garamond — Numerales en itálica · `--accent`
 - **Sustituto:** Times New Roman, serif
 - **Pesos:** 400 (itálica); 500 en numerales y años
-- **Tamaños:** 28px en numerales y años de la línea de tiempo; en títulos, 1.08 veces el tamaño del título
-- **Interlineado:** 1.2 (hereda el del título cuando es énfasis)
-- **Rol:** Palabra dorada en los títulos (`em`), numerales de servicio, pilar y paso, y años de la línea de tiempo.
+- **Tamaños:** 28px en numerales y años de la línea de tiempo
+- **Interlineado:** 1.2
+- **Rol:** Numerales de pilar y paso, y años de la línea de tiempo.
 
 ### Inter — Interfaz y texto · `--sans`
 - **Sustituto:** system-ui, -apple-system, sans-serif
@@ -83,7 +83,7 @@ Las tres se cargan desde Google Fonts en `index.html`. Montserrat ya no se usa.
 | Cifra de perfil (`.profile-return`, Servicios) | `--fs-metric-sm` |
 | Marca del pie (`.footer-brand`) | `--fs-brand` |
 | Cita de Filosofía (`blockquote`) | `--fs-quote` |
-| Numerales de servicio y pilar, años de línea de tiempo (peso 500) | `--fs-heading-sm` |
+| Numerales de pilar, años de línea de tiempo (peso 500) | `--fs-heading-sm` |
 | Numerales de paso (`.step-dot`, peso 500) | `--fs-heading-sm` |
 | Subtítulo del hero (`.hero p`) | `--fs-lead` |
 | Subtítulos de sección (`.section-sub`) y cierre (`.final-cta p`) | `--fs-lead` |
@@ -207,22 +207,22 @@ Todos los espacios son múltiplos de 4. Dos excepciones permitidas:
 ### Hero
 **Rol:** Apertura de cada página, con el titular principal.
 
-`.hero` en Inicio y `.subhero` en Servicios y Quiénes Somos. Titular en Playfair 400 `--fs-display`, interlineado 1.0, con una palabra en Cormorant itálica dorada. Subtítulo en Inter `--fs-lead`, color `--text-support`, interlineado 1.6. Fondo con retícula fina; en Inicio, el toro dorado a la derecha.
+`.hero` en Inicio y `.subhero` en Servicios y Quiénes Somos. Titular en Playfair 400 `--fs-display`, interlineado 1.0, todo en el mismo color, sin palabras destacadas. Subtítulo en Inter `--fs-lead`, color `--text-support`, interlineado 1.6. Fondo con retícula fina; en Inicio, el toro dorado a la derecha.
 
 ### Subtítulo de sección
-**Rol:** Texto de apoyo debajo de cada título de sección.
+**Rol:** Texto de apoyo opcional debajo del título de sección. No todas las secciones lo llevan.
 
-`.section-sub`. Inter `--fs-lead`, color `--text-support`, interlineado 1.6.
+`.section-sub`. Inter `--fs-lead`, color `--text-support`, interlineado 1.6. Va debajo del título, alineado a la izquierda, con `--space-24` de separación. El encabezado de sección (`.section-head`: section-tag, título y subtítulo) va en una sola columna. El título tiene un ancho máximo de 600px y el subtítulo de 800px, más ancho que el título, como en la referencia. El encabezado deja `--space-72` antes del contenido.
 
 ### Tarjeta de servicio
 **Rol:** Cada servicio del portafolio en la cuadrícula de Servicios.
 
-`.service`. Fondo `--bg`, relleno `--space-44` × `--space-36`. Número (`.num`) en Cormorant itálica dorada `--fs-heading-sm`, peso 500; título (`h3`) en Playfair `--fs-subheading`; cuerpo en Inter `--fs-body`, color `--text-support`. En hover el fondo cambia a `--bg-soft` y aparece una línea dorada inferior. Las tarjetas se separan con 1px de `gap`, que dibuja la línea entre ellas.
+`.service`. Fondo `--bg`, relleno `--space-44` × `--space-36`. Ícono de línea de Lucide (32px, trazo 1.5, margen inferior `--space-24`), sin número ni categoría; título (`h3`) en Playfair `--fs-subheading`, siempre en `--text`. El ícono va en `--text-dim` y en hover pasa a `--text`, igual que en Alianzas; cuerpo en Inter `--fs-body`, color `--text-support`. En hover el fondo cambia a `--bg-soft` y aparece una línea dorada inferior. Las tarjetas se separan con 1px de `gap`, que dibuja la línea entre ellas.
 
-### Tarjeta numerada
-**Rol:** Cada diferenciador de la firma en Inicio (9 tarjetas).
+### Lista de diferenciadores
+**Rol:** Los 9 diferenciadores de la firma en Inicio.
 
-No es un diseño nuevo: reutiliza la Tarjeta de servicio (`.services-grid` + `.service`). Fondo `--bg`, relleno `--space-44` × `--space-36`, líneas de 1px entre tarjetas y fondo `--bg-soft` en hover. El número va solo (01 a 09) en Cormorant itálica dorada `--fs-heading-sm`, peso 500, sin categoría y sin flecha. Cuadrícula de 3 columnas (2 en tableta, 1 en celular). El encabezado es igual al de las demás secciones: section-tag, título a la izquierda y subtítulo a la derecha.
+`.dif-grid` + `.dif-item`. Cuadrícula de 3 columnas en escritorio (3 filas × 3 columnas), 2 en tableta y 1 en celular, sin cajas, bordes ni fondos, al estilo de la referencia. Separación entre columnas `--space-48` y entre filas `--space-72` (`--space-48` en celular). Cada punto lleva un ícono de línea de Lucide (`.dif-icon`, 32px, trazo 1.5) del mismo color que el título (`--text`), con margen inferior `--space-16`; título (`h3`) en Playfair `--fs-subheading-sm`, color `--text`, margen inferior `--space-8`; texto en Inter `--fs-body`, color `--text-support`, interlineado 1.6. Íconos: tendencia al alza (`trending-up`), escudo (`shield-check`), velas (`chart-candlestick`), casa (`house`), balanza (`scale`), recibo (`receipt`), chip (`cpu`), maletín (`briefcase`) y globo (`globe`). En Alianzas y en Servicios los íconos van en `--text-dim` y pasan a `--text` en hover; el título siempre va en `--text`. El encabezado es igual al de las demás secciones.
 
 ### Pilar
 **Rol:** Cada valor de la filosofía de la firma.
@@ -242,7 +242,7 @@ No es un diseño nuevo: reutiliza la Tarjeta de servicio (`.services-grid` + `.s
 ### Alianzas
 **Rol:** Instituciones aliadas en Servicios.
 
-`.alianza`. Logo, nombre en Playfair `--fs-subheading-sm` (`.alianza h4`) y descripción en Inter. Las cifras y datos van en badges (`.alianza-badge`) en Inter `--fs-caption`, dentro de una pastilla (`--radius-pill`) con borde `--line`. Cuadrícula de 4 columnas en escritorio (8 tarjetas en 2 filas), 2 en tableta y 1 en celular. La pastilla se ajusta al largo del texto: las etiquetas largas pueden ocupar dos líneas.
+`.alianza`. Logo, nombre en Playfair `--fs-subheading-sm` (`.alianza h4`) y descripción en Inter. Las cifras y datos van en badges (`.alianza-badge`) en Inter `--fs-caption`, dentro de una pastilla (`--radius-pill`) con borde `--line`: una pastilla por tema, sin puntos separadores. Cuadrícula de 4 columnas en escritorio (8 tarjetas en 2 filas), 2 en tableta y 1 en celular. Las pastillas van juntas en un grupo (`.alianza-badges`) en fila, alineadas a la izquierda, con separación `--space-8` entre ellas (horizontal y vertical). Cada pastilla mide lo que su texto; si no caben en una línea, pasan completas a la siguiente, sin cortar el texto. El grupo va al pie de la tarjeta, así las pastillas de una misma fila de tarjetas quedan alineadas abajo.
 
 **Logos e íconos.** Aliado con marca: logo oficial (PNG o SVG con fondo transparente) guardado en `public/logos/`, en el espacio del logo (48px de alto; el logo mide máximo 40px de alto y 160px de ancho). Siempre en gris, y en blanco al pasar el mouse. Aliado sin marca propia (Plataformas Internacionales, Red de Real Estate, Abogados Aliados): ícono de línea de la librería Lucide, de 32px y trazo 1.5 (igual que las flechas del sitio), en `--text-dim` y `--text` en hover. Íconos: globo (`globe`), casa (`house`) y balanza (`scale`). No se dibujan íconos a mano.
 
@@ -252,6 +252,8 @@ No es un diseño nuevo: reutiliza la Tarjeta de servicio (`.services-grid` + `.s
 **Rol:** Datos clave de la firma en Inicio ($150M+, 25 años…).
 
 `.metrics`. Valor (`.metric-value`) en Playfair dorado `--fs-metric`, tracking -0.02em, margen inferior `--space-16`. Etiqueta (`.metric-label`) en Inter `--fs-body-sm`, color `--text-support`, sin mayúsculas.
+
+**Formato de montos:** Montos siempre con el signo $ y coma para los miles ($10,000). Cantidades grandes en texto: '$150 millones'. En cifras destacadas: '$150M+', sin espacio. El signo + va después del número (160+ mercados, 49+ países).
 
 ### Sección de socio
 **Rol:** Presentación del socio principal en Inicio.
@@ -282,10 +284,10 @@ No es un diseño nuevo: reutiliza la caja de Alianzas (2 columnas, líneas de 1p
 
 ### Hacer
 - Usar `--bg` (#0A0A0A) como fondo de página. El sitio nunca usa fondos blancos ni grises claros.
-- Usar `--gold` solo como acento: eyebrows, botón primario, página activa, numerales, años y la palabra en itálica de los títulos.
+- Usar `--gold` solo como acento: eyebrows, botón primario, página activa, numerales y años.
 - Usar `--text` para títulos y etiquetas, y `--text-support` para todo el texto secundario.
 - Separar capas con bordes finos (`--line-soft`, `--line`), no con sombras.
-- Títulos en Playfair 400; énfasis con `em` en Cormorant itálica dorada.
+- Títulos en Playfair 400, todo en el mismo color.
 - Usar siempre las variables del sistema (`--fs-…`, `--space-…`, `--radius-…`, `--shadow-…`) en vez de escribir números sueltos.
 - Espacios en múltiplos de 4 (`--space-4` a `--space-180`). El medio paso de 2px solo en detalles pequeños, como los badges.
 
@@ -298,6 +300,7 @@ No es un diseño nuevo: reutiliza la caja de Alianzas (2 columnas, líneas de 1p
 - No poner fondos de color en las tarjetas. Se distinguen por borde o por hover.
 - No crear tamaños, espacios ni esquinas fuera de la escala. Si hace falta uno nuevo, primero se agrega a este DESIGN.md.
 - No usar rayas ni guiones (— –) como separadores en textos visibles. Usar comas, paréntesis, dos puntos o un punto.
+- No destacar palabras en dorado ni en itálica dentro de títulos o párrafos.
 
 ## Superficies
 
@@ -349,8 +352,8 @@ Las imágenes son pocas y con intención. La protagonista es el toro dorado face
 
 **Ejemplos de uso correcto:**
 
-1. **Nueva sección:** fondo `--bg`, relleno vertical `--space-120`, contenido dentro de `.container` (ancho `--maxw`). Section-tag dorado encima, título en Playfair `--fs-heading` con una palabra en `em` Cormorant dorada, subtítulo en Inter `--fs-lead` color `--text-support`. Separar de la sección anterior con un borde `--line-soft`, sin sombras.
-2. **Nueva tarjeta:** usar el patrón de Tarjeta de servicio. Fondo `--bg`, relleno `--space-44` × `--space-36`, numeral en Cormorant itálica dorada `--fs-heading-sm` peso 500, título en Playfair `--fs-subheading`, cuerpo en Inter `--fs-body` color `--text-support`. En hover, fondo `--bg-soft`. Sin fondos de color ni sombras.
+1. **Nueva sección:** fondo `--bg`, relleno vertical `--space-120`, contenido dentro de `.container` (ancho `--maxw`). Section-tag dorado encima, título en Playfair `--fs-heading`, todo en el mismo color, y debajo, si hace falta, el subtítulo en Inter `--fs-lead` color `--text-support`. Separar de la sección anterior con un borde `--line-soft`, sin sombras.
+2. **Nueva tarjeta:** usar el patrón de Tarjeta de servicio. Fondo `--bg`, relleno `--space-44` × `--space-36`, ícono de Lucide en `--text-dim` que pasa a `--text` en hover, título en Playfair `--fs-subheading` color `--text`, cuerpo en Inter `--fs-body` color `--text-support`. En hover, fondo `--bg-soft`. Sin fondos de color ni sombras.
 3. **Nuevo botón:** usar Botón primario o Botón ghost, nunca un estilo nuevo. Esquinas `--radius-pill`, relleno `--space-12` × `--space-16`, Inter `--fs-body-sm` peso 500, sin mayúsculas.
 4. **Nuevo badge o etiqueta pequeña:** Inter `--fs-caption`, borde `--line`, esquinas `--radius-pill`, relleno `--space-2` × `--space-12`, texto dorado. Sin mayúsculas.
 5. **Nuevo texto destacado o cita:** Cormorant itálica `--fs-quote`, color `--text`, interlineado 1.6. No usar otro tamaño ni fuente.

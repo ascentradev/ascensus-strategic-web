@@ -21,7 +21,7 @@ export default function QuienesSomos() {
       </div>
       <div className="container subhero-inner">
         <div className="eyebrow reveal">Nuestra historia</div>
-        <h1 id="quienes-title" className="section-title reveal delay-1" style={{fontSize: 'var(--fs-display)', lineHeight: 1, marginBottom: 'var(--space-24)'}}>Dos décadas y media de <em>experiencia</em> a su servicio</h1>
+        <h1 id="quienes-title" className="section-title reveal delay-1" style={{fontSize: 'var(--fs-display)', lineHeight: 1, marginBottom: 'var(--space-24)'}}>Dos décadas y media de experiencia a su servicio</h1>
         <p className="section-sub reveal delay-2" style={{maxWidth: '640px'}}>Ascensus Strategic nace de 25 años de trayectoria en los mercados financieros de Costa Rica y la región.</p>
       </div>
     </section>
@@ -33,7 +33,6 @@ export default function QuienesSomos() {
             <div className="section-tag">Trayectoria</div>
             <h2 className="section-title">Los hitos que dieron forma a una firma nacida del mercado real.</h2>
           </div>
-          <p className="section-sub">Cada etapa consolidó experiencia operativa, relaciones de confianza y una visión patrimonial que hoy se institucionaliza en Ascensus Strategic.</p>
         </div>
         <div className="timeline">
           <article className="tl-item reveal">
@@ -52,13 +51,13 @@ export default function QuienesSomos() {
             <div className="tl-dot"></div>
             <div className="tl-year">2016</div>
             <h3 className="tl-title">Hito $100M</h3>
-            <p className="tl-desc">Más de US$100 millones bajo asesoría, con relaciones de confianza de largo plazo.</p>
+            <p className="tl-desc">Más de $100 millones bajo asesoría, con relaciones de confianza de largo plazo.</p>
           </article>
           <article className="tl-item reveal">
             <div className="tl-dot"></div>
             <div className="tl-year">2024</div>
-            <h3 className="tl-title">$150M+ AUM</h3>
-            <p className="tl-desc">El portafolio asesorado supera los US$150 millones en múltiples sectores e instrumentos.</p>
+            <h3 className="tl-title">Hito $150M+</h3>
+            <p className="tl-desc">El portafolio asesorado supera los $150 millones en múltiples sectores e instrumentos.</p>
           </article>
           <article className="tl-item reveal delay-1">
             <div className="tl-dot"></div>
@@ -75,7 +74,7 @@ export default function QuienesSomos() {
         <div className="section-head reveal">
           <div>
             <div className="section-tag">Quiénes somos</div>
-            <h2 className="section-title">Un equipo detrás de cada <em>decisión</em> patrimonial.</h2>
+            <h2 className="section-title">Un equipo detrás de cada decisión patrimonial.</h2>
           </div>
           <p className="section-sub">Ascensus Strategic reúne a profesionales acreditados en mercado de valores y seguros, con gestión comercial dedicada, trabajando de forma coordinada para que cada patrimonio reciba una asesoría integral, no la mirada de una sola persona.</p>
         </div>
@@ -160,7 +159,7 @@ export default function QuienesSomos() {
       </div>
       <div className="container">
         <div className="final-cta-inner reveal">
-          <h2>¿Listo para proteger su <em>patrimonio</em>?</h2>
+          <h2>¿Listo para proteger su patrimonio?</h2>
           <p>Agende una consulta privada con nuestro equipo en Escazú. Solo con cita previa.</p>
           <div className="cta-row" style={{justifyContent: 'center'}}>
             <button onClick={openContactModal} className="btn btn-primary">Conversemos</button>

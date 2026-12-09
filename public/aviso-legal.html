@@ -125,7 +125,6 @@
       font-family: var(--serif); font-size: clamp(28px, 5vw, 42px);
       font-weight: 400; line-height: 1.15; margin-bottom: var(--space-12);
     }
-    .page-title em { font-family: var(--accent); font-style: italic; color: var(--gold); font-size: 1.1em; }
     .updated {
       font-size: var(--fs-caption); color: var(--text-mute); margin-bottom: var(--space-64);
       padding-bottom: var(--space-40); border-bottom: 1px solid var(--line);
@@ -168,6 +167,8 @@
       .data-table td:first-child { width: 130px; color: var(--text); }
     table td:last-child { color: var(--text-support); }
     }
+        .back-link, .footer-note a, .page a { position: relative; }
+    .back-link::after, .footer-note a::after, .page a::after { content: ''; position: absolute; inset: -12px -4px; }
   </style>
 </head>
 <body>
@@ -180,7 +181,7 @@
 <main class="page">
 
   <div class="eyebrow">Legal</div>
-  <h1 class="page-title">Aviso <em>Legal</em></h1>
+  <h1 class="page-title">Aviso Legal</h1>
   <p class="updated">Última actualización: junio de 2026</p>
 
   <section>

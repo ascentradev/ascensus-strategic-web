@@ -111,7 +111,6 @@
     .page { max-width: 760px; margin: 0 auto; padding: var(--space-80) var(--space-40) var(--space-120); }
     .eyebrow { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: var(--fs-body-sm); letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin-bottom: var(--space-28); }
     .page-title { font-family: var(--serif); font-size: clamp(28px, 5vw, 42px); font-weight: 400; line-height: 1.15; margin-bottom: var(--space-12); }
-    .page-title em { font-family: var(--accent); font-style: italic; color: var(--gold); font-size: 1.1em; }
     .updated { font-size: var(--fs-caption); color: var(--text-mute); margin-bottom: var(--space-64); padding-bottom: var(--space-40); border-bottom: 1px solid var(--line); }
 
     section { margin-bottom: var(--space-52); }
@@ -148,6 +147,8 @@
       .top-bar { padding: var(--space-20) var(--space-24); }
       .page { padding: var(--space-48) var(--space-24) var(--space-80); }
     }
+        .back-link, .footer-note a, .page a { position: relative; }
+    .back-link::after, .footer-note a::after, .page a::after { content: ''; position: absolute; inset: -12px -4px; }
   </style>
 </head>
 <body>
@@ -160,7 +161,7 @@
 <main class="page">
 
   <div class="eyebrow">Legal</div>
-  <h1 class="page-title">Política de <em>Cumplimiento</em></h1>
+  <h1 class="page-title">Política de Cumplimiento</h1>
   <p class="updated">Última actualización: junio de 2026</p>
 
   <section>

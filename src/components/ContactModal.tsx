@@ -60,7 +60,7 @@ export default function ContactModal() {
         {status !== 'success' && (
           <>
             <div className="modal-eyebrow">Conversación privada</div>
-            <h3 className="modal-title" id="modalTitle">Envíenos su <em>consulta</em></h3>
+            <h3 className="modal-title" id="modalTitle">Envíenos su consulta</h3>
           </>
         )}
 
@@ -75,15 +75,18 @@ export default function ContactModal() {
             <div className="form-group"><label htmlFor="m-email">Correo electrónico</label><input id="m-email" type="email" name="email" placeholder="su@correo.com" required /></div>
             <div className="form-group">
               <label htmlFor="m-servicio">Servicio de interés</label>
-              <select id="m-servicio" name="servicio" required>
-                <option value="" disabled selected>Seleccione un servicio</option>
+              <select id="m-servicio" name="servicio" required defaultValue="">
+                <option value="" disabled>Seleccione un servicio</option>
                 <option value="Asesoría Bursátil">Asesoría Bursátil</option>
                 <option value="Portafolios de Inversión">Portafolios de Inversión</option>
                 <option value="Planes de Ahorro">Planes de Ahorro</option>
                 <option value="Seguros de Vida con Ahorro">Seguros de Vida con Ahorro</option>
                 <option value="Real Estate">Real Estate</option>
                 <option value="Asesoría Legal de Activos">Asesoría Legal de Activos</option>
+                <option value="Alianza Masterzon">Alianza Masterzon</option>
                 <option value="IA & Análisis de Datos">IA &amp; Análisis de Datos</option>
+                <option value="Asesoría Empresarial y Fiscal">Asesoría Empresarial y Fiscal</option>
+                <option value="Creación de Patrimonio Internacional">Creación de Patrimonio Internacional</option>
                 <option value="Otro / Consulta general">Otro / Consulta general</option>
               </select>
             </div>
