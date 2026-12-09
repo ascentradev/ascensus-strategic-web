@@ -84,12 +84,12 @@
     .service:hover{background:var(--bg-soft)}
     .service:hover::after{transform:scaleX(1)}
     .service:hover .arrow-icon{transform:translate(5px,-5px);color:var(--gold)}
-    .num{font-size:var(--fs-subheading);letter-spacing:0;text-transform:none;color:var(--gold);margin-bottom:var(--space-24);font-family:var(--accent);font-style:italic;font-weight:400;line-height:1.2}
+    .num{font-size:var(--fs-heading-sm);letter-spacing:0;text-transform:none;color:var(--gold);margin-bottom:var(--space-24);font-family:var(--accent);font-style:italic;font-weight:500;line-height:1.2}
     .service h3{font-family:var(--serif);font-size:var(--fs-subheading);font-weight:400;margin-bottom:var(--space-16);line-height:1.2}
     .service p{font-size:var(--fs-body);color:var(--text-support);line-height:1.6;flex:1;font-family:'Inter',ui-sans-serif,system-ui,-apple-system,sans-serif;font-weight:400}
     .arrow-icon{margin-top:var(--space-28);align-self:flex-end;color:var(--text-mute);transition:transform .35s var(--ease),color .35s}
     .arrow-icon svg{width:20px;height:20px}
-    .service-coming .num{color:var(--gold);font-family:var(--accent);font-style:italic;font-size:var(--fs-subheading);text-transform:none;letter-spacing:0;font-weight:400;line-height:1.2}
+    .service-coming .num{color:var(--gold);font-family:var(--accent);font-style:italic;font-size:var(--fs-heading-sm);text-transform:none;letter-spacing:0;font-weight:500;line-height:1.2}
     .service-coming h3{color:var(--text-dim)}
     .badge-soon{display:inline-block;font-size:var(--fs-caption);letter-spacing:0;text-transform:none;color:var(--gold);border:1px solid var(--line);border-radius:var(--radius-pill);padding:var(--space-2) var(--space-12);margin-left:var(--space-8);vertical-align:middle;font-family:'Inter',ui-sans-serif,system-ui,-apple-system,sans-serif;font-weight:500}
     .philosophy{background:#121214;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
@@ -102,7 +102,7 @@
     .pillars{display:flex;flex-direction:column}
     .pillar{display:flex;gap:var(--space-24);padding:var(--space-28) 0;border-bottom:1px solid var(--line-soft)}
     .pillar:first-child{border-top:1px solid var(--line-soft)}
-    .pillar-num{font-family:var(--accent);font-style:italic;font-size:var(--fs-subheading);font-weight:400;line-height:1.2;color:var(--gold);min-width:28px;padding-top:var(--space-2)}
+    .pillar-num{font-family:var(--accent);font-style:italic;font-size:var(--fs-heading-sm);font-weight:500;line-height:1.2;color:var(--gold);min-width:28px;padding-top:var(--space-2)}
     .pillar h4{font-family:var(--serif);font-size:var(--fs-subheading-sm);font-weight:400;margin-bottom:var(--space-8);line-height:1.2}
     .pillar p{font-size:var(--fs-body);color:var(--text-support);line-height:1.6;font-family:'Inter',ui-sans-serif,system-ui,-apple-system,sans-serif;font-weight:400}
     .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
@@ -110,7 +110,7 @@
     .process-line{position:absolute;top:27px;left:calc(12.5% + 14px);height:1px;background:linear-gradient(90deg,var(--gold),var(--gold-soft));z-index:1;width:0;box-shadow:var(--shadow-progress);transition:width 1.4s var(--ease-out)}
     .process-line.animated{width:calc(75% - 28px)}
     .step{padding:var(--space-72) var(--space-28) var(--space-40);position:relative;z-index:2;text-align:center}
-    .step-dot{width:54px;height:54px;border:1px solid var(--line);border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-28);font-family:var(--accent);font-style:italic;font-size:var(--fs-subheading);color:var(--text-dim);background:var(--bg);transition:border-color .5s,color .5s,background .5s,box-shadow .5s;position:relative;z-index:2}
+    .step-dot{width:54px;height:54px;border:1px solid var(--line);border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-28);font-family:var(--accent);font-style:italic;font-size:var(--fs-heading-sm);font-weight:500;color:var(--text-dim);background:var(--bg);transition:border-color .5s,color .5s,background .5s,box-shadow .5s;position:relative;z-index:2}
     .step.lit .step-dot{border-color:var(--gold);color:var(--gold);background:var(--bg-elev);box-shadow:var(--shadow-step)}
     .step h4{font-family:var(--serif);font-size:var(--fs-subheading-sm);font-weight:400;margin-bottom:var(--space-12);line-height:1.2}
     .step p{font-size:var(--fs-body);color:var(--text-support);line-height:1.6;font-family:'Inter',ui-sans-serif,system-ui,-apple-system,sans-serif;font-weight:400}

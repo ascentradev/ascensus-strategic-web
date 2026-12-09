@@ -26,7 +26,7 @@ export default function Footer() {
             <h5>Oficina</h5>
             <ul>
               <li>Escazú, Edificio Corporativo<br />Centro 27</li>
-              <li><span className="label">Horario</span>Lun–Vie 8:00 AM – 5:00 PM</li>
+              <li><span className="label">Horario</span>Lunes a viernes, 8:00 AM a 5:00 PM</li>
               <li>Solo con cita previa</li>
             </ul>
           </div>

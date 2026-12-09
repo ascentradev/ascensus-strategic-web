@@ -74,7 +74,7 @@ export default function Servicios() {
           <article className="service reveal">
             <div className="num">07 / Empresas</div>
             <h3>Alianza Masterzon</h3>
-            <p>Asesoría a inversionistas en descuento de facturas y contratos de café, y mejores costos de descuento para empresas — alianza con Masterzon.</p>
+            <p>Asesoría a inversionistas en descuento de facturas y contratos de café, y mejores costos de descuento para empresas. En alianza con Masterzon.</p>
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
           <article className="service reveal delay-1">
@@ -86,13 +86,13 @@ export default function Servicios() {
           <article className="service reveal delay-2">
             <div className="num">09 / Empresas</div>
             <h3>Asesoría Empresarial y Fiscal</h3>
-            <p>Planificación fiscal y defensa administrativa, estructura corporativa, contratos y precios de transferencia, y asesoría financiera a socios y accionistas. Incluye servicios de tercerización (administración de nómina y outsourcing de personal) y de recursos humanos (perfiles de puesto, auditorías de nómina y asesoría laboral) — alianza con Excellence Consulting.</p>
+            <p>Planificación fiscal y defensa administrativa, estructura corporativa, contratos y precios de transferencia, y asesoría financiera a socios y accionistas. Incluye servicios de tercerización (administración de nómina y outsourcing de personal) y de recursos humanos (perfiles de puesto, auditorías de nómina y asesoría laboral). En alianza con Excellence Consulting.</p>
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
           <article className="service reveal">
             <div className="num">10 / Inversión internacional</div>
             <h3>Creación de Patrimonio Internacional</h3>
-            <p>Planes de ahorro e inversión en plataformas internacionales para todo tipo de inversionista: desde US$10.000 de capital o aportes mensuales desde US$300. Acceso a más de 160 mercados —acciones, ETFs, bonos y fondos mutuos—, plataformas digitales en tiempo real, custodia en instituciones financieras de primer nivel y cuentas protegidas.</p>
+            <p>Planes de ahorro e inversión en plataformas internacionales para todo tipo de inversionista: desde US$10.000 de capital o aportes mensuales desde US$300. Acceso a más de 160 mercados (acciones, ETFs, bonos y fondos mutuos), plataformas digitales en tiempo real, custodia en instituciones financieras de primer nivel y cuentas protegidas.</p>
             <div className="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
           </article>
         </div>

@@ -39,11 +39,11 @@ export default function Inicio() {
     <section className="metrics" aria-label="Indicadores destacados">
       <div className="container metrics-grid">
         <article className="metric reveal">
-          <div className="metric-value">$<span className="count" data-target="150">0</span>M+</div>
+          <div className="metric-value">$<span className="count" data-target="150">150</span>M+</div>
           <div className="metric-label">Activos asesorados</div>
         </article>
         <article className="metric reveal delay-1">
-          <div className="metric-value"><span className="count" data-target="25">0</span> años</div>
+          <div className="metric-value"><span className="count" data-target="25">25</span> años</div>
           <div className="metric-label">De experiencia en banca y mercado de valores</div>
         </article>
         <article className="metric reveal delay-2">
@@ -101,7 +101,7 @@ export default function Inicio() {
           <article className="service reveal delay-1">
             <div className="num">08</div>
             <h3>Asesoría empresarial y fiscal</h3>
-            <p>Planificación fiscal y defensa administrativa, estructura corporativa y asesoría financiera a socios y accionistas, con servicios de tercerización —administración de nómina y outsourcing de personal— y de recursos humanos: perfiles de puesto, auditorías de nómina y asesoría laboral.</p>
+            <p>Planificación fiscal y defensa administrativa, estructura corporativa y asesoría financiera a socios y accionistas, con servicios de tercerización (administración de nómina y outsourcing de personal) y de recursos humanos: perfiles de puesto, auditorías de nómina y asesoría laboral.</p>
           </article>
           <article className="service reveal delay-2">
             <div className="num">09</div>
@@ -109,7 +109,6 @@ export default function Inicio() {
             <p>A partir de plataformas internacionales de primer nivel: más de 160 mercados, plataformas digitales en tiempo real y custodia en instituciones de primer nivel, para todo tipo de inversionista desde US$10.000.</p>
           </article>
         </div>
-        <div className="section-tag reveal" style={{marginTop: 'var(--space-40)', marginBottom: 0}}>Aliados supervisados por SUGEVAL y SUGESE · Bolsa Nacional de Valores · Equipo multidisciplinario</div>
       </div>
     </section>
 

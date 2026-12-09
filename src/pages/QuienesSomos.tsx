@@ -95,7 +95,7 @@ export default function QuienesSomos() {
             <div className="team-tags"><span className="alianza-badge">Desarrollo comercial</span></div>
           </article>
         </div>
-        <p className="section-sub team-note reveal">Nuestros asesores están acreditados ante las entidades correspondientes —la Bolsa Nacional de Valores y SUGESE— y desarrollan cada gestión conforme a la normativa aplicable.</p>
+        <p className="section-sub team-note reveal">Nuestros asesores están acreditados ante las entidades correspondientes, la Bolsa Nacional de Valores y SUGESE, y desarrollan cada gestión conforme a la normativa aplicable.</p>
       </div>
     </section>
 
@@ -169,7 +169,7 @@ export default function QuienesSomos() {
             <span><a href="mailto:info@ascentrategic.com">info@ascentrategic.com</a></span>
             <span><a href="tel:+50688158332">(506) 8815-8332</a></span>
             <span>Escazú, Centro 27</span>
-            <span>Lun–Vie 8–5 PM</span>
+            <span>Lunes a viernes, 8:00 AM a 5:00 PM</span>
           </div>
         </div>
       </div>

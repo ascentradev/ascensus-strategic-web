@@ -33,7 +33,7 @@ export default function ContactModal() {
     const fd = new FormData(event.currentTarget);
     const payload = {
       access_key: ACCESS_KEY,
-      subject: 'Nueva consulta — Ascentrategic',
+      subject: 'Nueva consulta · Ascentrategic',
       from_name: 'Ascentrategic Formulario Web',
       nombre:   fd.get('nombre'),
       email:    fd.get('email'),

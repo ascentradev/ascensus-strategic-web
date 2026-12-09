@@ -41,7 +41,13 @@ export function usePageEffects(options: PageEffectsOptions = {}) {
         }
       });
     }, { threshold: 0.3 });
-    document.querySelectorAll('.metrics').forEach((el) => counterObserver.observe(el));
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion) {
+      document.querySelectorAll('.metrics').forEach((el) => {
+        el.querySelectorAll<HTMLElement>('.count').forEach((count) => { count.textContent = count.dataset.start || '0'; });
+        counterObserver.observe(el);
+      });
+    }
 
     const timeouts: number[] = [];
     const processGrid = document.getElementById('processGrid');

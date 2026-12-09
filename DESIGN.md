@@ -38,8 +38,8 @@ Ascentrategic vive en un negro profundo y cálido (#0A0A0A), con una textura de 
 
 ### Cormorant Garamond — Énfasis en itálica · `--accent`
 - **Sustituto:** Times New Roman, serif
-- **Pesos:** 400 (itálica)
-- **Tamaños:** 22px; en títulos, 1.08 veces el tamaño del título
+- **Pesos:** 400 (itálica); 500 en numerales y años
+- **Tamaños:** 28px en numerales y años de la línea de tiempo; en títulos, 1.08 veces el tamaño del título
 - **Interlineado:** 1.2 (hereda el del título cuando es énfasis)
 - **Rol:** Palabra dorada en los títulos (`em`), numerales de servicio, pilar y paso, y años de la línea de tiempo.
 
@@ -83,8 +83,8 @@ Las tres se cargan desde Google Fonts en `index.html`. Montserrat ya no se usa.
 | Cifra de perfil (`.profile-return`, Servicios) | `--fs-metric-sm` |
 | Marca del pie (`.footer-brand`) | `--fs-brand` |
 | Cita de Filosofía (`blockquote`) | `--fs-quote` |
-| Numerales de servicio y pilar, años de línea de tiempo | `--fs-subheading` |
-| Numerales de paso (`.step-dot`) | `--fs-subheading` |
+| Numerales de servicio y pilar, años de línea de tiempo (peso 500) | `--fs-heading-sm` |
+| Numerales de paso (`.step-dot`, peso 500) | `--fs-heading-sm` |
 | Subtítulo del hero (`.hero p`) | `--fs-lead` |
 | Subtítulos de sección (`.section-sub`) y cierre (`.final-cta p`) | `--fs-lead` |
 | Cuerpo de tarjetas, pasos, pilares, biografía, mensajes | `--fs-body` |
@@ -217,27 +217,27 @@ Todos los espacios son múltiplos de 4. Dos excepciones permitidas:
 ### Tarjeta de servicio
 **Rol:** Cada servicio del portafolio en la cuadrícula de Servicios.
 
-`.service`. Fondo `--bg`, relleno `--space-44` × `--space-36`. Número (`.num`) en Cormorant itálica dorada `--fs-subheading`; título (`h3`) en Playfair `--fs-subheading`; cuerpo en Inter `--fs-body`, color `--text-support`. En hover el fondo cambia a `--bg-soft` y aparece una línea dorada inferior. Las tarjetas se separan con 1px de `gap`, que dibuja la línea entre ellas.
+`.service`. Fondo `--bg`, relleno `--space-44` × `--space-36`. Número (`.num`) en Cormorant itálica dorada `--fs-heading-sm`, peso 500; título (`h3`) en Playfair `--fs-subheading`; cuerpo en Inter `--fs-body`, color `--text-support`. En hover el fondo cambia a `--bg-soft` y aparece una línea dorada inferior. Las tarjetas se separan con 1px de `gap`, que dibuja la línea entre ellas.
 
 ### Tarjeta numerada
 **Rol:** Cada diferenciador de la firma en Inicio (9 tarjetas).
 
-No es un diseño nuevo: reutiliza la Tarjeta de servicio (`.services-grid` + `.service`). Fondo `--bg`, relleno `--space-44` × `--space-36`, líneas de 1px entre tarjetas y fondo `--bg-soft` en hover. El número va solo (01 a 09) en Cormorant itálica dorada `--fs-subheading`, sin categoría y sin flecha. Cuadrícula de 3 columnas (2 en tableta, 1 en celular). El encabezado es igual al de las demás secciones: section-tag, título a la izquierda y subtítulo a la derecha.
+No es un diseño nuevo: reutiliza la Tarjeta de servicio (`.services-grid` + `.service`). Fondo `--bg`, relleno `--space-44` × `--space-36`, líneas de 1px entre tarjetas y fondo `--bg-soft` en hover. El número va solo (01 a 09) en Cormorant itálica dorada `--fs-heading-sm`, peso 500, sin categoría y sin flecha. Cuadrícula de 3 columnas (2 en tableta, 1 en celular). El encabezado es igual al de las demás secciones: section-tag, título a la izquierda y subtítulo a la derecha.
 
 ### Pilar
 **Rol:** Cada valor de la filosofía de la firma.
 
-`.pillar`. Fila con separación `--space-24` y relleno vertical `--space-28`, separada por un borde `--line-soft`. Numeral romano (`.pillar-num`) en Cormorant itálica dorada `--fs-subheading`; título (`h4`) en Playfair `--fs-subheading-sm`; texto en Inter `--fs-body`, color `--text-support`.
+`.pillar`. Fila con separación `--space-24` y relleno vertical `--space-28`, separada por un borde `--line-soft`. Numeral romano (`.pillar-num`) en Cormorant itálica dorada `--fs-heading-sm`, peso 500; título (`h4`) en Playfair `--fs-subheading-sm`; texto en Inter `--fs-body`, color `--text-support`.
 
 ### Paso de proceso
 **Rol:** Cada etapa del método de trabajo (Diagnóstico, Estrategia, Implementación, Seguimiento).
 
-`.step`. Relleno `--space-72` × `--space-28` × `--space-40`, centrado. Círculo (`.step-dot`, esquinas `--radius-full`) con numeral romano en Cormorant itálica `--fs-subheading`, gris cálido; dorado con `--shadow-step` cuando el paso está activo. Título (`h4`) en Playfair `--fs-subheading-sm`; texto en Inter `--fs-body`, color `--text-support`. Los pasos se unen con una línea dorada con `--shadow-progress`.
+`.step`. Relleno `--space-72` × `--space-28` × `--space-40`, centrado. Círculo (`.step-dot`, esquinas `--radius-full`) con numeral romano en Cormorant itálica `--fs-heading-sm`, peso 500, gris cálido; dorado con `--shadow-step` cuando el paso está activo. Título (`h4`) en Playfair `--fs-subheading-sm`; texto en Inter `--fs-body`, color `--text-support`. Los pasos se unen con una línea dorada con `--shadow-progress`.
 
 ### Línea de tiempo
 **Rol:** Hitos de la trayectoria en Quiénes Somos.
 
-`.timeline`. Año (`.tl-year`) en Cormorant itálica dorada `--fs-subheading`; título (`.tl-title`) en Playfair `--fs-subheading`; descripción (`.tl-desc`) en Inter `--fs-body`, color `--text-support`. Cada hito tiene un punto dorado (`--radius-full`) que brilla con `--shadow-timeline` al aparecer.
+`.timeline`. Año (`.tl-year`) en Cormorant itálica dorada `--fs-heading-sm`, peso 500; título (`.tl-title`) en Playfair `--fs-subheading`; descripción (`.tl-desc`) en Inter `--fs-body`, color `--text-support`. Cada hito tiene un punto dorado (`--radius-full`) que brilla con `--shadow-timeline` al aparecer.
 
 ### Alianzas
 **Rol:** Instituciones aliadas en Servicios.
@@ -297,6 +297,7 @@ No es un diseño nuevo: reutiliza la caja de Alianzas (2 columnas, líneas de 1p
 - No mezclar esquinas en un mismo componente: botones, badges y nav en pastilla (`--radius-pill`), modales en `--radius-md`.
 - No poner fondos de color en las tarjetas. Se distinguen por borde o por hover.
 - No crear tamaños, espacios ni esquinas fuera de la escala. Si hace falta uno nuevo, primero se agrega a este DESIGN.md.
+- No usar rayas ni guiones (— –) como separadores en textos visibles. Usar comas, paréntesis, dos puntos o un punto.
 
 ## Superficies
 
@@ -349,7 +350,7 @@ Las imágenes son pocas y con intención. La protagonista es el toro dorado face
 **Ejemplos de uso correcto:**
 
 1. **Nueva sección:** fondo `--bg`, relleno vertical `--space-120`, contenido dentro de `.container` (ancho `--maxw`). Section-tag dorado encima, título en Playfair `--fs-heading` con una palabra en `em` Cormorant dorada, subtítulo en Inter `--fs-lead` color `--text-support`. Separar de la sección anterior con un borde `--line-soft`, sin sombras.
-2. **Nueva tarjeta:** usar el patrón de Tarjeta de servicio. Fondo `--bg`, relleno `--space-44` × `--space-36`, numeral en Cormorant itálica dorada `--fs-subheading`, título en Playfair `--fs-subheading`, cuerpo en Inter `--fs-body` color `--text-support`. En hover, fondo `--bg-soft`. Sin fondos de color ni sombras.
+2. **Nueva tarjeta:** usar el patrón de Tarjeta de servicio. Fondo `--bg`, relleno `--space-44` × `--space-36`, numeral en Cormorant itálica dorada `--fs-heading-sm` peso 500, título en Playfair `--fs-subheading`, cuerpo en Inter `--fs-body` color `--text-support`. En hover, fondo `--bg-soft`. Sin fondos de color ni sombras.
 3. **Nuevo botón:** usar Botón primario o Botón ghost, nunca un estilo nuevo. Esquinas `--radius-pill`, relleno `--space-12` × `--space-16`, Inter `--fs-body-sm` peso 500, sin mayúsculas.
 4. **Nuevo badge o etiqueta pequeña:** Inter `--fs-caption`, borde `--line`, esquinas `--radius-pill`, relleno `--space-2` × `--space-12`, texto dorado. Sin mayúsculas.
 5. **Nuevo texto destacado o cita:** Cormorant itálica `--fs-quote`, color `--text`, interlineado 1.6. No usar otro tamaño ni fuente.
